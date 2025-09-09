@@ -1,0 +1,24 @@
+[debug] [2025-09-05T20:09:32.680Z] ----------------------------------------------------------------------
+[debug] [2025-09-05T20:09:32.685Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Administrator\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js apps:create android food_panda (android) --package-name=com.example.instagram_clone --json --project=catalog-app-7ffee
+[debug] [2025-09-05T20:09:32.686Z] CLI Version:   14.15.2
+[debug] [2025-09-05T20:09:32.686Z] Platform:      win32
+[debug] [2025-09-05T20:09:32.686Z] Node Version:  v22.19.0
+[debug] [2025-09-05T20:09:32.687Z] Time:          Sat Sep 06 2025 01:09:32 GMT+0500 (Pakistan Standard Time)
+[debug] [2025-09-05T20:09:32.688Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-05T20:09:32.699Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-05T20:09:32.700Z] > authorizing via signed-in user (hassanjamal6577987@gmail.com)
+[info] Create your ANDROID app in project catalog-app-7ffee:
+[debug] [2025-09-05T20:09:32.706Z] Checked if tokens are valid: true, expires at: 1757106073441
+[debug] [2025-09-05T20:09:32.707Z] Checked if tokens are valid: true, expires at: 1757106073441
+[debug] [2025-09-05T20:09:32.709Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1beta1/projects/catalog-app-7ffee/androidApps [none]
+[debug] [2025-09-05T20:09:32.709Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/catalog-app-7ffee/androidApps {"displayName":"food_panda (android)","packageName":"com.example.instagram_clone"}
+[debug] [2025-09-05T20:09:33.873Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1beta1/projects/catalog-app-7ffee/androidApps 429
+[debug] [2025-09-05T20:09:33.873Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/catalog-app-7ffee/androidApps {"error":{"code":429,"message":"Quota exceeded for quota metric 'Provision requests' and limit 'Provision requests per minute' of service 'firebase.googleapis.com' for consumer 'project_number:563584335869'.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"RATE_LIMIT_EXCEEDED","domain":"googleapis.com","metadata":{"quota_location":"global","quota_limit":"ProvisionPerMinutePerProject","quota_unit":"1/min/{project}","quota_limit_value":"60","consumer":"projects/563584335869","quota_metric":"firebase.googleapis.com/provision_requests","service":"firebase.googleapis.com"}},{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Request a higher quota limit.","url":"https://cloud.google.com/docs/quotas/help/request_increase"}]}]}}
+[debug] [2025-09-05T20:09:33.875Z] Request to https://firebase.googleapis.com/v1beta1/projects/catalog-app-7ffee/androidApps had HTTP Error: 429, Quota exceeded for quota metric 'Provision requests' and limit 'Provision requests per minute' of service 'firebase.googleapis.com' for consumer 'project_number:563584335869'.
+[debug] [2025-09-05T20:09:34.627Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/catalog-app-7ffee/androidApps had HTTP Error: 429, Quota exceeded for quota metric 'Provision requests' and limit 'Provision requests per minute' of service 'firebase.googleapis.com' for consumer 'project_number:563584335869'.
+    at responseToError (C:\Users\Administrator\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:52:12)
+    at RetryOperation._fn (C:\Users\Administrator\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:312:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to create Android app for project catalog-app-7ffee. See firebase-debug.log for more info.
